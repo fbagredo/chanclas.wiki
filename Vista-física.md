@@ -1,1 +1,2 @@
-![deployment_diagram drawio](https://github.com/user-attachments/assets/bd333dde-c622-4986-8036-6a6802e5eec2)
+
+![deployment_diagram drawio](https://github.com/user-attachments/assets/0a934183-f8b5-40d3-a380-aab20448eed1)
