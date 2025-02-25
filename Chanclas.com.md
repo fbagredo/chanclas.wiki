@@ -14,12 +14,12 @@
 
 # Stack tecnológico:
 
-Java 19
-ReactJS
-Spring boot (3.2.x)
-Kafka
-Base de datos no relacional
-Nube
+-Java 19
+-ReactJS
+-Spring boot (3.2.x)
+-Kafka
+-Base de datos no relacional
+-Nube
 
 # Supuesto:
 - ERP, Manejado de Inventario, Expone API  
@@ -27,12 +27,12 @@ Nube
 # Requerimientos no funcionales:
 
 Rendimiento:
-Latencia: 40ms
-Concurrencia: 16 peticiones por segundo
+- Latencia: 40ms
+- Concurrencia: 16 peticiones por segundo
 
 Seguridad:
-Uso de JWT para autenticar usuarios
+- Uso de JWT para autenticar usuarios
 
 Disponibilidad:
-24/7
+- 24/7
 
