@@ -8,5 +8,6 @@ Se proponen las siguientes vistas de arquitectura:
 - [Vista Lógica](https://github.com/fbagredo/chanclas/wiki/Vista-l%C3%B3gica)
 - [Vista de procesos](https://github.com/fbagredo/chanclas/wiki/Vista-de-proceso)
 - [Vista de desarrollo](https://github.com/fbagredo/chanclas/wiki/Vista-de-desarrollo)
+- [Vista física](https://github.com/fbagredo/chanclas/wiki/Vista-f%C3%ADsica)
 
  
