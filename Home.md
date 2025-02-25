@@ -4,4 +4,6 @@
 
 Se proponen las siguientes vistas de arquitectura:
 
+[Vista de procesos](https://github.com/fbagredo/chanclas/wiki/Vista-de-proceso)
+
  
