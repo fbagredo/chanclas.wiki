@@ -4,6 +4,7 @@
 
 Se proponen las siguientes vistas de arquitectura:
 
-[Vista de procesos](https://github.com/fbagredo/chanclas/wiki/Vista-de-proceso)
+- [Vista Lógica](https://github.com/fbagredo/chanclas/wiki/Vista-l%C3%B3gica)
+- [Vista de procesos](https://github.com/fbagredo/chanclas/wiki/Vista-de-proceso)
 
  
