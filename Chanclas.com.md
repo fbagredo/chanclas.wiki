@@ -6,13 +6,13 @@
 - La nueva app es un canal además del "sistema" en los puntos físicos.
 - ERP administrada por chanclas.com.
 
-#Decisiones de arquitectura y técnicas
+# Decisiones de arquitectura y técnicas
 - La arquitectura va utilizar el estilo de microservicios.
 - Resilientes a prueba de fallos, patrón Circuit breaker.
 - Kafka, para mensajería, de creación de pedidos.
 - Consumo restful asincrónico para pagos y rastro de envíos.
 
-#Stack tecnológico:
+# Stack tecnológico:
 
 Java 19
 ReactJS
@@ -21,10 +21,10 @@ Kafka
 Base de datos no relacional
 Nube
 
-#Supuesto:
+# Supuesto:
 - ERP, Manejado de Inventario, Expone API  
 
-#Requerimientos no funcionales:
+# Requerimientos no funcionales:
 
 Rendimiento:
 Latencia: 40ms
