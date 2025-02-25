@@ -1,3 +1,3 @@
 
 
-![Diagrama de secuencia](https://drive.google.com/file/d/1oG8sZCK8LA8TUttuxbRXKRWWGUQh0PdC/view?usp=sharing)
+![sequence_diagram_updated drawio](https://github.com/user-attachments/assets/9e2ae1de-bd18-4a14-954a-b269893657fb)
