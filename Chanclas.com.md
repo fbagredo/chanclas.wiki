@@ -14,12 +14,12 @@
 
 # Stack tecnológico:
 
--Java 19
--ReactJS
--Spring boot (3.2.x)
--Kafka
--Base de datos no relacional
--Nube
+- Java 19
+- ReactJS
+- Spring boot (3.2.x)
+- Kafka
+- Base de datos no relacional
+- Nube
 
 # Supuesto:
 - ERP, Manejado de Inventario, Expone API  
