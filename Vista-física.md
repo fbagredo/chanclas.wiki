@@ -17,4 +17,4 @@ Kafka en clúster para tolerancia a fallos.
 
 🔹 Alta disponibilidad con replicas
 
-"Cada servicio tiene al menos tres réplicas. Si una instancia falla, Kubernetes redirige el tráfico sin afectar al usuario."
+"Cada servicio tiene al menos dos réplicas. Si una instancia falla, Kubernetes redirige el tráfico sin afectar al usuario."
