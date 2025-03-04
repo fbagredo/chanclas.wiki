@@ -36,3 +36,17 @@ Seguridad:
 Disponibilidad:
 - 24/7
 
+<html>
+<body>
+<!--StartFragment--><p data-start="4251" data-end="4294">📌 <strong data-start="4254" data-end="4292">Principales desafíos y soluciones:</strong></p>
+Riesgo | Mitigación
+-- | --
+Fallo en pasarela de pagos | Circuit Breaker y reintentos con Kafka
+Sobre carga del sistema | Autoescalado en Kubernetes
+Caída del ERP | Persistencia de eventos en Kafka
+Picos de tráfico inesperados | Balanceo de carga con Kubernetes
+
+<!--EndFragment-->
+</body>
+</html>
+
