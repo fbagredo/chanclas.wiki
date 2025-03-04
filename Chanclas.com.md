@@ -1,6 +1,6 @@
 # Restricciones:
 
-- API de consulta de Catalogo, Consumir los productos con el precio, calculado y entregado.
+- Eventos  de consulta de Catalogo, Consumir los productos con el precio, calculado y entregado.
 - UN canal de venta, WEB.
 - Servicio de pagos Externo, debe exponer API Restful.
 - La nueva app es un canal además del "sistema" en los puntos físicos.
